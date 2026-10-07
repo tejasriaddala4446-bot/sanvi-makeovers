@@ -1,0 +1,1 @@
+console.log("Beauty brand website loaded successfully!");
